@@ -6,7 +6,7 @@ Dormy Swing is made by David Moran. This policy covers the app on iPhone.
 
 **Your swing videos stay on your phone.** Dormy Swing analyses your swing on your iPhone. Body tracking uses Apple's Vision framework, and every measurement, fault check and drill suggestion is worked out on the device. Your videos, and the body positions measured from them, are not uploaded anywhere by the app.
 
-**What the app uses.** The camera, to record your swing. The microphone, to record sound with your swing videos. Your photo library, only for videos you choose to import. Swings, reviews and settings are saved in the app's storage on your device. They are left out of iCloud and computer backups, so they stay on this iPhone. There is no account or login. Deleting a swing in the app, or deleting the app, removes them. A clip or review leaves your phone only if you share or export it yourself.
+**What the app uses.** The camera, to record your swing. The microphone, to record sound with your swing videos. Your photo library, only for videos you choose to import, and to save a review video there when you tap Save to Photos. Swings, reviews and settings are saved in the app's storage on your device. They are left out of iCloud and computer backups, so they stay on this iPhone. There is no account or login. Deleting a swing in the app, or deleting the app, removes them. A clip or review leaves your phone only if you share or export it yourself.
 
 **No tracking, ads or analytics.** The app has no advertising and no analytics, and it doesn't track you across other apps or websites.
 
