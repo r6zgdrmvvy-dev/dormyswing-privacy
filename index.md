@@ -21,7 +21,6 @@ Dormy Swing is made by David Moran. This policy covers the app on iPhone.
 
 **No tracking, ads or analytics.** The app has no advertising and no analytics, and it doesn't track you across other apps or websites.
 
-**Videos on YouTube.** Some drills link to example videos on YouTube, and the pro comparison can play a public YouTube video inside the app using YouTube's privacy-enhanced player. Nothing loads until you tap. When you do, YouTube receives the request for that video, and [Google's privacy policy](https://policies.google.com/privacy) applies. The in-app player keeps no cookies after you close it. Links to published swing studies open in your browser.
 
 **TestFlight.** If you test a pre-release version through Apple's TestFlight, Apple may share crash reports and any feedback you choose to send with us. We use these only to fix and improve the app.
 
